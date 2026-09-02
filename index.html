@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visit Barcelona & Spain — Travel 2026</title>
+<meta name="description" content="Barcelona travel guide and Spain packages for 2026: Barcelona, Madrid and Andalusia, with hotels, tours and local experiences.">
+<meta name="theme-color" content="#C60B1E">
+<meta property="og:title" content="Visit Barcelona & Spain — Your Mediterranean Story Starts Here">
+<meta property="og:description" content="Catalonia's capital. 300 sunny days, 9 UNESCO sites, 4.5km of beaches. Book now from €499.">
+<meta property="og:image" content="https://images.pexels.com/photos/31405655/pexels-photo-31405655.jpeg?auto=compress&cs=tinysrgb&w=1800">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇪🇸</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristDestination","name":"Barcelona","description":"Capital of Catalonia, Spain","geo":{"@type":"GeoCoordinates","latitude":41.3851,"longitude":2.1734}}</script>
+</head>
+<body>
+
+<div class="senyera"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<!-- UTILITY BAR -->
+<div class="utility">
+  <div class="utility-left">
+    <span>✦ Official Partner of Turisme de Barcelona</span>
+    <span class="dot">•</span>
+    <a href="tel:+34932000000">📞 +34 93 200 00 00</a>
+    <a href="mailto:hello@visitbarcelona.cat">hello@visitbarcelona.cat</a>
+  </div>
+  <div class="utility-right">
+    <span class="trust">🔒 ATOL Protected • ⭐ 4.8/5 (2,847 reviews)</span>
+    <div class="dropdown">
+      <button class="lang-btn" id="langBtn">🇺🇸 EN ▾</button>
+      <div class="dropdown-menu" id="langMenu">
+        <button data-lang="en" class="active">🇺🇸 English</button>
+        <button data-lang="pt">🇧🇷 Português</button>
+        <button data-lang="es">🇪🇸 Español</button>
+      </div>
+    </div>
+    <div class="dropdown">
+      <button class="curr-btn" id="currBtn">€ EUR ▾</button>
+      <div class="dropdown-menu" id="currMenu">
+        <button data-curr="EUR" class="active">€ EUR — Euro</button>
+        <button data-curr="USD">$ USD — Dollar</button>
+        <button data-curr="GBP">£ GBP — Pound</button>
+        <button data-curr="BRL">R$ BRL — Real</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<nav id="mainNav">
+  <a href="#" class="logo"><div class="logo-mark">✦</div> BARCEL<b>ONA</b> <small>CATALONIA • SPAIN • EST. 15 BC</small></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#about" data-i18n="navAbout">About</a>
+    <a href="#why" data-i18n="navWhy">Why Go</a>
+    <a href="#experience" data-i18n="navExp">Experience</a>
+    <a href="#packages" data-i18n="navPkg">Packages</a>
+    <a href="#gallery" data-i18n="navGallery">Gallery</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <button id="hamburger" class="hamburger" aria-label="Menu">☰</button>
+  <div class="nav-actions">
+    <button id="darkModeBtn" class="dark-toggle" aria-label="Toggle dark mode" title="Click to toggle Dark/Light mode">
+      <span class="toggle-track">
+        <span class="toggle-thumb">
+          <span class="toggle-icon sun">☀️</span>
+          <span class="toggle-icon moon">🌙</span>
+        </span>
+        <span class="toggle-stars">✦ ✦</span>
+      </span>
+      <span class="toggle-label" id="toggleLabel">Dark</span>
+    </button>
+    <a href="#" id="navBookBtn" class="btn-cta" data-i18n="bookNow">BOOK NOW →</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="badge"><i></i> #1 CITY BREAK IN EUROPE 2026 — CONDÉ NAST TRAVELER</div>
+    <h1 data-i18n="heroTitle">Your Story<br>Starts in <em>Barcelona</em></h1>
+    <p data-i18n="heroSub"><strong>Catalonia's capital on the Mediterranean.</strong> 300 sunny days, 9 UNESCO sites, world-class food. The only city where Gaudí, beach & Gothic history are 10 minutes apart.</p>
+    
+    <!-- SEARCH WIDGET - with date picker -->
+    <form class="search-widget" id="searchWidget">
+      <div class="sw-field">
+        <label data-i18n="destLabel">Destination</label>
+        <div class="sw-input"><span>📍</span><input value="Barcelona, Catalonia" readonly><small>Spain • 1.6M people</small></div>
+      </div>
+      <div class="sw-field date-field">
+        <label data-i18n="datesLabel">Check-in → Check-out</label>
+        <div class="sw-input date-inputs">
+          <span>📅</span>
+          <input type="date" id="checkin" required>
+          <span style="opacity:0.5">→</span>
+          <input type="date" id="checkout" required>
+        </div>
+        <small id="dateHint" data-i18n="dateHint">Choose your dates</small>
+      </div>
+      <div class="sw-field">
+        <label data-i18n="travelersLabel">Travelers</label>
+        <div class="sw-input"><span>👥</span><select id="travelers"><option>2 Adults</option><option>1 Adult</option><option>2 Adults, 1 Child</option><option>2 Adults, 2 Children</option><option>4 Adults</option></select></div>
+      </div>
+      <button type="submit" class="sw-btn" data-i18n="searchBtn">Search Packages →</button>
+    </form>
+    <div class="hero-trust">
+      <span>✓ Free cancellation</span><span>✓ Best price guarantee</span><span>✓ Instant confirmation</span><span>✓ 24/7 support</span>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><strong>50k+</strong><span>Happy Travelers</span></div>
+    <div class="hero-stat"><strong>4.9★</strong><span>2,847 Reviews</span></div>
+    <div class="hero-stat"><strong>9</strong><span>UNESCO Sites</span></div>
+    <div class="hero-stat"><strong>24/7</strong><span>Local Support</span></div>
+  </div>
+</header>
+
+<!-- PRESS -->
+<section class="press">
+  <p>As seen in</p>
+  <div class="press-logos">
+    <span>THE NEW YORK TIMES</span><span>NATIONAL GEOGRAPHIC</span><span>CONDÉ NAST</span><span>LONELY PLANET</span><span>THE GUARDIAN</span><span>FORBES</span>
+  </div>
+  <div class="trust-strip">
+    <span>⭐⭐⭐⭐⭐ 4.8/5 on Trustpilot (2,847)</span>
+    <span>•</span>
+    <span>🔒 SSL Secure • ATOL • IATA</span>
+    <span>•</span>
+    <span>🏆 Best Destination 2024, 2025, 2026</span>
+  </div>
+</section>
+
+<!-- OFFER COUNTDOWN -->
+<div class="offer-bar" id="offerBar">
+  <div class="offer-left"><span class="pulse"></span> <strong>Limited Spring Offer:</strong> Save <span data-price="150">€150</span> on Premium & Luxury — ends in <strong id="countdown">04:22:18:45</strong></div>
+  <a href="#" class="offer-btn" id="offerBtn">Claim Discount →</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="section-header">
+    <div class="eyebrow" data-i18n="aboutEyebrow">Spain • Catalonia • Barcelona</div>
+    <h2 data-i18n="aboutTitle">Not Just a City.<br><em>A Country Inside a Country.</em></h2>
+    <p data-i18n="aboutSub">Three identities in one destination. Understand Catalonia to love Barcelona.</p>
+    <div class="divider-senyera"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="kpi-number">47M</div><div class="kpi-label">Spain — 2nd Most Visited</div><p>Flamenco, tapas, Prado, Alhambra — and Barcelona as its creative capital.</p></div>
+    <div class="kpi"><div class="kpi-number">7.6M</div><div class="kpi-label">Catalonia — Own Nation</div><p>Own language (Catalan), parliament, Senyera flag since 9th century.</p></div>
+    <div class="kpi"><div class="kpi-number">101km²</div><div class="kpi-label">Barcelona — Compact</div><p>Beach to Gothic Quarter in 15 min. Metro + 7km beachfront cycle lane.</p></div>
+    <div class="kpi"><div class="kpi-number">300+</div><div class="kpi-label">Sunny Days</div><p>12°C winter, 29°C summer. Swimmable May–Oct. Best: Apr-Jun & Sep-Oct.</p></div>
+  </div>
+  <div class="country-grid">
+    <div class="country-text">
+      <h3>Why <span>Catalonia</span> Makes It Magic</h3>
+      <p>Barcelona is capital of <strong>Catalonia (Catalunya)</strong> — not "just Spain". Catalan is spoken by 9M people, you'll hear <em>"Bon dia"</em> before "Buenos días".</p>
+      <p>The Senyera (yellow-red stripes) is Europe's oldest flag. That pride makes the city more creative, independent and welcoming.</p>
+      <ul class="bullets">
+        <li><i>🗣</i><span><strong>Bilingual:</strong> Catalan & Spanish — both official</span></li>
+        <li><i>🏛</i><span><strong>Founded 15 BC</strong> as Roman Barcino — 2,000 years layered</span></li>
+        <li><i>🎨</i><span><strong>Modernisme:</strong> Catalan Art Nouveau — Gaudí & 2,000+ protected buildings</span></li>
+      </ul>
+      <div class="quote-box">"Barcelona is Catalonia — and that's why it's different." — Local saying</div>
+    </div>
+    <div class="country-img"></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="section-header">
+    <div class="eyebrow" data-i18n="whyEyebrow">Why Barcelona?</div>
+    <h2 data-i18n="whyTitle">One City.<br><em>Six Reasons Zero Regrets.</em></h2>
+    <p data-i18n="whySub">Beach, culture, food and party — no choosing, no compromise.</p>
+  </div>
+  <div class="grid3">
+    <div class="card"><div class="card-img" style="background-image:url('https://images.pexels.com/photos/31405655/pexels-photo-31405655.jpeg?auto=compress&cs=tinysrgb&w=1800')"><span class="card-tag">🎨 Architecture</span></div><div class="card-body"><h3>City of Gaudí</h3><p><strong>Sagrada Família, Park Güell, Casa Batlló</strong> — 7 UNESCO sites. Surreal, colorful, unforgettable.</p><span class="card-link">Explore Modernisme →</span></div></div>
+    <div class="card"><div class="card-img" style="background-image:url('https://images.pexels.com/photos/34998182/pexels-photo-34998182.jpeg?auto=compress&cs=tinysrgb&w=1400')"><span class="card-tag">🏖 Beach</span></div><div class="card-body"><h3>Mediterranean Life</h3><p><strong>4.5 km of city beaches.</strong> Museum in the morning, swim at Barceloneta at 4pm.</p><span class="card-link">See Barceloneta →</span></div></div>
+    <div class="card"><div class="card-img" style="background-image:url('https://images.pexels.com/photos/18506412/pexels-photo-18506412.jpeg?auto=compress&cs=tinysrgb&w=1400')"><span class="card-tag">🏛 History</span></div><div class="card-body"><h3>2,000 Years</h3><p>Roman walls, Gothic Quarter, El Call Jewish quarter. Every alley is a time machine.</p><span class="card-link">Walk El Gòtic →</span></div></div>
+    <div class="card"><div class="card-img" style="background-image:url('https://images.pexels.com/photos/27397555/pexels-photo-27397555.jpeg?auto=compress&cs=tinysrgb&w=1400')"><span class="card-tag">🥘 Food</span></div><div class="card-body"><h3>Michelin Heaven</h3><p>24 stars, La Boqueria since 1217, tapas, paella. Capital of Catalan cuisine.</p><span class="card-link">Taste →</span></div></div>
+    <div class="card"><div class="card-img" style="background-image:url('https://images.pexels.com/photos/16428930/pexels-photo-16428930.jpeg?auto=compress&cs=tinysrgb&w=1400')"><span class="card-tag">⚽ Passion</span></div><div class="card-body"><h3>Més que un Club</h3><p><strong>Camp Nou 99,354 seats</strong> — Europe's biggest. Football as identity.</p><span class="card-link">Feel Barça →</span></div></div>
+    <div class="card"><div class="card-img" style="background-image:url('https://images.pexels.com/photos/23247801/pexels-photo-23247801.jpeg?auto=compress&cs=tinysrgb&w=1400')"><span class="card-tag">💃 Nightlife</span></div><div class="card-body"><h3>All Night Long</h3><p>La Mercè, Primavera, Sónar, flamenco, beach clubs. 365 nights a year.</p><span class="card-link">Party →</span></div></div>
+  </div>
+  <div class="guarantee">
+    <div class="g-item"><span>✓</span><div><strong>Best Price Guarantee</strong><p>Found cheaper? We refund 110%.</p></div></div>
+    <div class="g-item"><span>✓</span><div><strong>Free Cancellation</strong><p>Up to 48h before — no questions.</p></div></div>
+    <div class="g-item"><span>✓</span><div><strong>24/7 Local Support</strong><p>Real humans in Barcelona, EN/ES/CA.</p></div></div>
+    <div class="g-item"><span>✓</span><div><strong>Instant Confirmation</strong><p>Vouchers in 5 minutes by email & WhatsApp.</p></div></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="places">
+  <div class="section-header"><div class="eyebrow" data-i18n="expEyebrow">Experience Deep</div><h2 data-i18n="expTitle">What Will You Do <em>First?</em></h2></div>
+  <div class="place-row">
+    <div class="place-text"><div class="eyebrow">El Gòtic • 15 BC</div><h3>1. Get Lost in <span>2,000 Years</span></h3><p>Roman Barcino → Gothic Quarter. Temple of Augustus, Cathedral (1298), Plaça Reial, El Call (Jewish quarter).</p><p>Best with no map in the morning — follow the smell of bravas.</p><ul class="list"><li>Cathedral & MUHBA Roman walls</li><li>El Born & Picasso Museum</li><li>Tapas crawl locals love</li></ul><div class="quote-box">Tip: Free walking tour daily 10:00 Plaça Catalunya.</div></div>
+    <div class="place-img" style="background-image:url('https://images.pexels.com/photos/18506412/pexels-photo-18506412.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+  </div>
+  <div class="place-row reverse">
+    <div class="place-text"><div class="eyebrow">Gaudí • 1882 → Now</div><h3>2. Step Into <span>Gaudí's Dream</span></h3><p><strong>Sagrada Família</strong> — only unfinished UNESCO site, 18 towers. Park Güell mosaic salamander, Casa Batlló dragon roof, La Pedrera.</p><p>Catalan Modernisme is bolder than French Art Nouveau — nature as architecture.</p><ul class="list"><li>Sagrada — book 2 weeks ahead</li><li>Park Güell at sunrise — best light, no queue</li><li>Passeig de Gràcia: open-air museum</li></ul></div>
+    <div class="place-img" style="background-image:url('https://images.pexels.com/photos/15907217/pexels-photo-15907217.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+  </div>
+  <div class="place-row">
+    <div class="place-text"><div class="eyebrow">La Boqueria • Since 1217</div><h3>3. Taste <span>Heaven</span></h3><p><strong>La Boqueria</strong> — 200 stalls, jamón ibérico, cava, fruit mountains. Catalan <em>mar i muntanya</em>: crema catalana, fideuà, calçots.</p><ul class="list"><li>Paella with sea view — Barceloneta</li><li>Vermouth + conservas 12:00 ritual</li><li>Churros at Granja Viader (1870)</li></ul></div>
+    <div class="place-img" style="background-image:url('https://images.pexels.com/photos/27397555/pexels-photo-27397555.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+  </div>
+</section>
+
+<!-- MAP + PRACTICAL -->
+<section class="map-section">
+  <div class="map-grid">
+    <div class="map-text">
+      <div class="eyebrow">Where in the World</div>
+      <h3>Heart of the<br><span>Mediterranean</span></h3>
+      <p>2h from London, 1h from Paris, 8h from NYC. BCN Airport 15 km from center — Aerobús 35 min, metro L9.</p>
+      <div class="map-bullets">
+        <div><strong>📍 Location</strong><p>NE Spain, Costa Brava, Pyrenees 1.5h</p></div>
+        <div><strong>🚇 Getting Around</strong><p>Walkable + metro + 7km beach bike lane</p></div>
+        <div><strong>🛡 Safety</strong><p>Very safe — watch pickpockets in crowds</p></div>
+      </div>
+      <a href="https://maps.google.com/?q=Barcelona" target="_blank" class="btn-outline">Open in Google Maps →</a>
+    </div>
+    <div class="map-frame">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d95877.47777008385!2d1.97994!3d41.394768!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a49816718e30e5%3A0x44b0fb3d4f47660a!2sBarcelona!5e0!3m2!1sen!2ses!4v1700000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Barcelona map"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CULTURE -->
+<section id="culture" class="culture">
+  <div class="section-header"><div class="eyebrow" data-i18n="cultureEyebrow" style="color:var(--yellow)">Catalan Soul</div><h2>Culture <em>Alive.</em></h2><p>Language, towers, roses & football — Catalonia's heart beats loud.</p></div>
+  <div class="culture-grid">
+    <div class="culture-card"><h4><span>🗣</span> Language</h4><p data-i18n="cul1Desc"><strong>Catalan ≠ dialect.</strong> 10M speakers. "Benvinguts" first, "Bon dia, merci".</p></div>
+    <div class="culture-card"><h4><span>🏰</span> Castellers</h4><p data-i18n="cul2Desc">Human towers 10 levels, UNESCO. Trust + balance. See at La Mercè Sept.</p></div>
+    <div class="culture-card"><h4><span>🌹</span> Sant Jordi</h4><p data-i18n="cul3Desc">Apr 23: roses & books. Barcelona = world's largest bookstore for a day.</p></div>
+    <div class="culture-card"><h4><span>💃</span> Sardana</h4><p data-i18n="cul4Desc">Circle dance in Plaça Sant Jaume. Flamenco duende in El Raval after.</p></div>
+    <div class="culture-card"><h4><span>⚽</span> More Than a Club</h4><p data-i18n="cul5Desc">Barça motto is political history. Camp Nou = temple.</p></div>
+    <div class="culture-card"><h4><span>🎶</span> Festivals</h4><p data-i18n="cul6Desc">La Mercè (correfoc fire), Primavera Sound, Sónar.</p></div>
+  </div>
+  <div class="senyera-divider"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<!-- SPAIN DESTINATIONS -->
+<section id="spain" class="spain-destinations">
+  <div class="section-header">
+    <div class="eyebrow">More of Spain</div>
+    <h2>Barcelona is the Start.<br><em>Spain Has Much More.</em></h2>
+    <p>Combine the Mediterranean energy of Barcelona with Madrid, Andalusia and Valencia.</p>
+  </div>
+  <div class="spain-grid">
+    <article class="spain-card"><div class="spain-card-img" style="background-image:url('https://images.pexels.com/photos/30662116/pexels-photo-30662116.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div><div class="spain-card-body"><span>Capital</span><h3>Madrid</h3><p>Prado Museum, Retiro Park, royal history, tapas neighborhoods and late-night city life.</p></div></article>
+    <article class="spain-card"><div class="spain-card-img" style="background-image:url('https://images.pexels.com/photos/22940938/pexels-photo-22940938.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div><div class="spain-card-body"><span>Southern Spain</span><h3>Andalusia</h3><p>Seville, Granada and Córdoba: flamenco, white villages, Moorish palaces and warm evenings.</p></div></article>
+    <article class="spain-card"><div class="spain-card-img" style="background-image:url('https://images.pexels.com/photos/37290291/pexels-photo-37290291.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div><div class="spain-card-body"><span>Mediterranean</span><h3>Valencia</h3><p>City of Arts and Sciences, beaches, historic streets and the birthplace of paella.</p></div></article>
+  </div>
+</section>
+
+<!-- FOOD -->
+<section id="taste" class="food">
+  <div class="section-header"><div class="eyebrow" data-i18n="foodEyebrow">Eat Like a Catalan</div><h2 data-i18n="foodTitle">Menu You <em>Must Try.</em></h2><p data-i18n="foodSub">4 essentials — order these and locals will love you.</p></div>
+  <div class="menu-grid">
+    <div class="menu-card"><img src="https://images.pexels.com/photos/27848355/pexels-photo-27848355.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Paella de marisco"><div><h4>Paella de Marisc</h4><div class="price" data-price="18">€18 • Must-try</div><p>Saffron rice, Mediterranean seafood.</p></div></div>
+    <div class="menu-card"><img src="https://images.pexels.com/photos/21327987/pexels-photo-21327987.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Patatas bravas e tapas"><div><h4>Patatas Bravas</h4><div class="price" data-price="6">€6 • Tap</div><p>Spicy brava + aioli — judge a bar by its bravas.</p></div></div>
+    <div class="menu-card"><img src="https://images.pexels.com/photos/7593465/pexels-photo-7593465.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Crema catalana"><div><h4>Crema Catalana</h4><div class="price" data-price="7">€7 • Dessert</div><p>14th century — older than crème brûlée.</p></div></div>
+    <div class="menu-card"><img src="https://images.pexels.com/photos/21327980/pexels-photo-21327980.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Vermute e tapas"><div><h4>Vermouth & Conservas</h4><div class="price" data-price="5">€5 • Aperitivo</div><p>Reus vermouth + gourmet tin — 12:00 ritual.</p></div></div>
+  </div>
+</section>
+
+<!-- PACKAGES - PRICING -->
+<section id="packages" class="packages-section">
+  <div class="section-header">
+    <div class="eyebrow" data-i18n="packagesEyebrow">Spain Packages 2026</div>
+    <h2 data-i18n="packagesTitle">Choose Your <em>Spain.</em></h2>
+    <p data-i18n="packagesSub">Spain only: flight + hotel + local experiences. Free cancellation and instant confirmation.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="price-card">
+      <div class="pc-head"><span>Barcelona Escape</span><small>4D / 3N</small></div>
+      <div class="pc-price"><strong data-price="499">€499</strong><span>/person</span></div>
+      <p class="pc-sub">Barcelona essentials — Gaudí, Gothic Quarter and Mediterranean life</p>
+      <ul><li>✓ Flight + 3★ hotel in Barcelona</li><li>✓ Sagrada Família skip-the-line</li><li>✓ Gothic Quarter & El Born walking tour</li><li>✓ Breakfast</li><li>✓ Local support in Spain</li></ul>
+      <button class="btn-pkg" data-pkg="barcelona">Select Barcelona →</button>
+      <small class="pc-note">2 people, double room</small>
+    </div>
+    <div class="price-card featured">
+      <div class="pc-badge">★ Most Popular — Save <span data-price="150">€150</span></div>
+      <div class="pc-head"><span>Madrid & Barcelona</span><small>7D / 6N</small></div>
+      <div class="pc-price"><strong data-price="999">€999</strong><span class="old" data-price="1149">€1,149</span><span>/person</span></div>
+      <p class="pc-sub">Two icons of Spain in one trip</p>
+      <ul><li>✓ Flight + 4★ hotels in Madrid and Barcelona</li><li>✓ High-speed train Madrid → Barcelona</li><li>✓ Prado Museum + historic Madrid walk</li><li>✓ Full Gaudí experience in Barcelona</li><li>✓ Breakfast + 1 tapas dinner</li></ul>
+      <button class="btn-pkg primary" data-pkg="madrid-barcelona">Select Madrid & Barcelona →</button>
+      <small class="pc-note">Best for a first trip to Spain</small>
+    </div>
+    <div class="price-card">
+      <div class="pc-head"><span>Andalusia Route</span><small>8D / 7N</small></div>
+      <div class="pc-price"><strong data-price="1399">€1,399</strong><span>/person</span></div>
+      <p class="pc-sub">Seville + Granada + Córdoba — southern Spain</p>
+      <ul><li>✓ Flight + 4★ hotels in Spain</li><li>✓ Seville historic center + flamenco show</li><li>✓ Alhambra experience in Granada</li><li>✓ Córdoba day trip</li><li>✓ Breakfast + transfers between cities</li></ul>
+      <button class="btn-pkg" data-pkg="andalusia">Select Andalusia →</button>
+      <small class="pc-note">100% Spain • No destinations outside Spain</small>
+    </div>
+  </div>
+  <div class="compare-link"><a href="#" id="compareBtn">Compare all Spain packages →</a> • <span>Pay in 12× interest-free • Spain itineraries only</span></div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+  <div class="section-header"><div class="eyebrow" data-i18n="galleryEyebrow">Gallery</div><h2 data-i18n="galleryTitle">Barcelona in <em>Frames.</em></h2><p data-i18n="gallerySub">Tap any image — real traveler photos.</p></div>
+  <div class="masonry">
+    <div class="m-item tall" style="background-image:url('https://images.pexels.com/photos/31405655/pexels-photo-31405655.jpeg?auto=compress&cs=tinysrgb&w=1800')"></div>
+    <div class="m-item" style="background-image:url('https://images.pexels.com/photos/34998182/pexels-photo-34998182.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+    <div class="m-item" style="background-image:url('https://images.pexels.com/photos/18506412/pexels-photo-18506412.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+    <div class="m-item wide" style="background-image:url('https://images.pexels.com/photos/15907217/pexels-photo-15907217.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+    <div class="m-item" style="background-image:url('https://images.pexels.com/photos/27397555/pexels-photo-27397555.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+    <div class="m-item tall" style="background-image:url('https://images.pexels.com/photos/16428930/pexels-photo-16428930.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+    <div class="m-item" style="background-image:url('https://images.pexels.com/photos/23247801/pexels-photo-23247801.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+    <div class="m-item" style="background-image:url('https://images.pexels.com/photos/30662116/pexels-photo-30662116.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+    <div class="m-item wide" style="background-image:url('https://images.pexels.com/photos/22940938/pexels-photo-22940938.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+    <div class="m-item" style="background-image:url('https://images.pexels.com/photos/37290291/pexels-photo-37290291.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+  </div>
+  <div class="gallery-cta"><span>📸 Share your trip #VisitBarcelona</span><a href="#" id="watchBtn2">▶ Watch Official Video</a></div>
+</section>
+
+<!-- TESTIMONIALS CAROUSEL -->
+<section class="testimonials">
+  <div class="eyebrow" data-i18n="testimonialsEyebrow">Verified Reviews</div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:38px;color:white">Travelers Love Us</h2>
+  <div class="carousel" id="carousel">
+    <div class="c-track">
+      <div class="quote-card active"><p>"Barcelona stole my heart. Premium package was flawless — every tour on time, hotel sea view incredible. 3 days became 3 weeks."</p><div class="quote-author"><img src="https://i.pravatar.cc/100?img=32" alt=""><div><strong>Sarah Mitchell, USA</strong><span>Premium • June 2025 • ⭐⭐⭐⭐⭐ Verified</span></div></div></div>
+      <div class="quote-card"><p>"Best city in Europe. Sagrada made me cry, La Boqueria made me want to move. Support team answered WhatsApp at 23:00!"</p><div class="quote-author"><img src="https://i.pravatar.cc/100?img=15" alt=""><div><strong>James Carter, UK</strong><span>Essential • Aug 2025 • ⭐⭐⭐⭐⭐ Verified</span></div></div></div>
+      <div class="quote-card"><p>"Luxury was worth every euro. Private Montserrat + yacht sunset = once in lifetime. Visca Catalunya!"</p><div class="quote-author"><img src="https://i.pravatar.cc/100?img=26" alt=""><div><strong>Ana Souza, Brazil</strong><span>Luxury • July 2025 • ⭐⭐⭐⭐⭐ Verified</span></div></div></div>
+    </div>
+    <div class="c-dots"><button class="c-dot active"></button><button class="c-dot"></button><button class="c-dot"></button></div>
+  </div>
+</section>
+
+<!-- PRACTICAL -->
+<section id="visit" class="practical">
+  <div class="section-header"><div class="eyebrow" data-i18n="practicalEyebrow">Plan Your Trip</div><h2 data-i18n="practicalTitle">Good to Know <em>Before You Go.</em></h2></div>
+  <div class="info-grid">
+    <div class="info-box"><span>✈ BCN Airport</span><strong>15 km from center</strong><p data-i18n="prac1Desc">3rd busiest Spain. NYC 8h, London 2h, SP 11h. Aerobús 35 min.</p></div>
+    <div class="info-box"><span>💶 Euro (€)</span><strong>Tapas €4–12</strong><p data-i18n="prac2Desc">Metro €2.40, T-casual 10 trips €11.35 — best deal.</p></div>
+    <div class="info-box"><span>🗣 Catalan + Spanish</span><strong>Bon dia!</strong><p data-i18n="prac3Desc">Both official. English fine in center.</p></div>
+    <div class="info-box"><span>☀ Apr–Jun / Sep–Oct</span><strong>Best months</strong><p data-i18n="prac4Desc">Perfect weather, fewer crowds. Sea May–Oct.</p></div>
+    <div class="info-box"><span>🚇 Walk + Metro</span><strong>Very walkable</strong><p data-i18n="prac5Desc">Most sights 15 min. 7km beach cycle lane.</p></div>
+    <div class="info-box"><span>🛡 Very Safe</span><strong>LGBTQ+ welcoming</strong><p data-i18n="prac6Desc">Watch pickpockets in crowds only.</p></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq">
+  <div class="section-header"><div class="eyebrow" data-i18n="faqEyebrow">FAQ</div><h2 data-i18n="faqTitle">Answers <em>Before You Ask.</em></h2></div>
+  <div class="faq-list">
+    <div class="faq-item open"><button class="faq-q">Is Barcelona safe for tourists? <span>+</span></button><div class="faq-a"><p>Yes — one of Europe's safest cities. Standard big-city care: keep phone in front pocket in Sagrada / Rambla crowds, use hotel safe. Violent crime is very rare. LGBTQ+ travelers report feeling very welcome.</p></div></div>
+    <div class="faq-item"><button class="faq-q">Do I need Catalan language? <span>+</span></button><div class="faq-a"><p>No. Spanish + English is enough everywhere central. But "Bon dia" (good morning), "Merci" (thanks) makes locals smile — Catalan is appreciated, not required.</p></div></div>
+    <div class="faq-item"><button class="faq-q">What's included in packages? <span>+</span></button><div class="faq-a"><p>All packages stay in Spain. Choose Barcelona, Madrid + Barcelona, or Andalusia. Each includes flight, hotels and selected local experiences, with free cancellation up to 48h before.</p></div></div>
+    <div class="faq-item"><button class="faq-q">How far is beach from center? <span>+</span></button><div class="faq-a"><p>Barceloneta beach is 15 min walk from Gothic Quarter, 10 min by metro L4. 4.5 km of city beaches — you can museum in morning, swim at 4pm, tapas at sunset.</p></div></div>
+    <div class="faq-item"><button class="faq-q">When to book Sagrada Família? <span>+</span></button><div class="faq-a"><p>2 weeks ahead in high season (Jun-Sep), 3–5 days in low season. Our packages include skip-the-line — you don't queue. Park Güell best at sunrise (08:00 slot).</p></div></div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="nl-grid">
+    <div><h3>Get <span data-price="100">€100 off</span> your first trip</h3><p>Join 45,000 travelers. Monthly hidden bars, new Gaudí openings & secret sales — no spam.</p></div>
+    <form id="nlForm" class="nl-form"><input type="email" placeholder="Your email" required><button type="submit" data-i18n="newsletterBtn">Get Discount →</button></form>
+  </div>
+  <p class="nl-note">By joining you agree to privacy policy. Unsubscribe anytime. 🔒 No spam.</p>
+</section>
+
+<section id="book" class="cta">
+  <h2 data-i18n="ctaTitle">Your Barcelona Story<br>Starts Now.</h2>
+  <p data-i18n="ctaSub">One flight away from Gaudí, beach & Catalan passion. Best price guaranteed.</p>
+  <a href="#" id="bookBtn" class="btn-primary" style="font-size:18px;padding:18px 40px;" data-i18n="ctaBtn">Check Availability →</a>
+  <div class="price-box"><span>From</span> <strong data-price="499">€499</strong> <span>• Flight + 4 Nights Hotel • Free cancellation</span></div>
+  <p style="margin-top:18px;font-size:12px;opacity:0.85">✦ Secure booking • 50,000+ travelers • 4.9★ rated • ¡Visca Barça i Visca Catalunya!</p>
+  <div class="pay-icons">VISA • MASTERCARD • AMEX • PAYPAL • KLARNA 12× • APPLE PAY</div>
+</section>
+
+<!-- BOOKING MODAL -->
+<div id="bookingModal" class="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" id="closeModal">✕</button>
+    <div class="modal-senyera"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="modal-header">
+      <div class="modal-badge">✈ SPAIN 2026 — 3 PACKAGES</div>
+      <h3>Choose Your <em>Spain Experience</em></h3>
+      <p>All itineraries are in Spain. Flight + hotel + tours included. 12× interest-free. Free cancellation.</p>
+    </div>
+    <div class="packages">
+      <div class="pkg" data-pkg="barcelona"><div class="pkg-img" style="background-image:url('https://images.pexels.com/photos/31405655/pexels-photo-31405655.jpeg?auto=compress&cs=tinysrgb&w=1800')"></div><div class="pkg-body"><div class="pkg-top"><span class="pkg-name">Barcelona Escape</span><span class="pkg-days">4D / 3N</span></div><h4>Barcelona Escape</h4><ul><li>✓ Flight + 3★ Barcelona hotel</li><li>✓ Sagrada Família</li><li>✓ Gothic Quarter & El Born</li><li>✓ Breakfast</li></ul><div class="pkg-price"><span>from</span><strong data-price="499">€499</strong><small>/person</small></div><button class="btn-pkg">Select Barcelona →</button></div></div>
+      <div class="pkg featured" data-pkg="madrid-barcelona"><div class="pkg-badge">★ Most Popular</div><div class="pkg-img" style="background-image:url('https://images.pexels.com/photos/30662116/pexels-photo-30662116.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div><div class="pkg-body"><div class="pkg-top"><span class="pkg-name" style="color:var(--red)">Madrid & Barcelona</span><span class="pkg-days">7D / 6N</span></div><h4>Madrid & Barcelona</h4><ul><li>✓ 4★ hotels in both cities</li><li>✓ High-speed train</li><li>✓ Prado + historic Madrid</li><li>✓ Full Gaudí experience</li><li>✓ Breakfast + tapas dinner</li></ul><div class="pkg-price"><span>from</span><strong data-price="999">€999</strong><small class="old">€1,149</small><small>/person</small></div><button class="btn-pkg primary">Select Madrid & Barcelona →</button></div></div>
+      <div class="pkg" data-pkg="andalusia"><div class="pkg-img" style="background-image:url('https://images.pexels.com/photos/22940938/pexels-photo-22940938.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div><div class="pkg-body"><div class="pkg-top"><span class="pkg-name">Andalusia Route</span><span class="pkg-days">8D / 7N</span></div><h4>Andalusia Route</h4><ul><li>✓ Seville + Granada + Córdoba</li><li>✓ Flamenco show</li><li>✓ Alhambra experience</li><li>✓ Intercity transfers</li><li>✓ Breakfast</li></ul><div class="pkg-price"><span>from</span><strong data-price="1399">€1,399</strong><small>/person</small></div><button class="btn-pkg">Select Andalusia →</button></div></div>
+    </div>
+    <div id="checkoutForm" class="checkout" style="display:none"><div class="checkout-divider"></div><h4 id="checkoutTitle">Complete your booking</h4><p id="checkoutSubtitle"></p><form id="bookingForm"><div class="form-grid"><label>Full Name<input type="text" placeholder="Alex Johnson" required></label><label>Email<input type="email" placeholder="alex@email.com" required></label><label>Travel Date<input type="date" required></label><label>Travelers<select><option>1 traveler</option><option selected>2 travelers</option><option>3 travelers</option><option>4+ travelers</option></select></label></div><div class="form-actions"><button type="button" class="btn-secondary-dark" id="backToPackages">← Back</button><button type="submit" class="btn-primary" style="background:var(--red);color:white">Confirm Booking →</button></div><p class="form-note">🔒 Secure • Free cancellation 48h • Instant confirmation</p></form></div>
+    <div id="checkoutSuccess" class="success" style="display:none"><div class="success-icon">✓</div><h4>Booking Confirmed! 🎉</h4><p>Your <strong id="successPkg"></strong> request received. Team will contact you in 2h.</p><p style="margin-top:12px;font-size:13px;color:#666">Check email. Help? <a href="mailto:hello@visitbarcelona.cat" style="color:var(--red);font-weight:700">hello@visitbarcelona.cat</a> • +34 93 200 00 00</p><button class="btn-primary" id="closeSuccess" style="margin-top:18px;background:var(--navy);color:white">Continue Exploring →</button></div>
+  </div>
+</div>
+
+<!-- GALLERY LIGHTBOX -->
+<div id="lightbox" class="lightbox"><button id="lbClose">✕</button><img id="lbImg" src=""><p id="lbCap"></p></div>
+
+<footer>
+  <div class="footer-grid">
+    <div><strong style="font-family:'Playfair Display',serif;font-size:18px;color:white">BARCELONA</strong><p style="margin-top:8px;color:#94a3b8;font-size:13px">Official Barcelona travel 2026.<br>Turisme de Barcelona partner.<br>ATOL • IATA • SSL Secure.</p><div class="social">IG • TK • YT • FB</div></div>
+    <div><strong>Explore</strong><a href="#about">About Spain/Catalonia</a><a href="#why">Why Barcelona</a><a href="#experience">Experiences</a><a href="#spain">More of Spain</a><a href="#gallery">Gallery</a></div>
+    <div><strong>Packages</strong><a href="#packages">Barcelona €499</a><a href="#packages">Madrid + Barcelona €999</a><a href="#packages">Andalusia €1,399</a><a href="#" id="footerBook" data-i18n="ctaBtn">Check Availability →</a></div>
+    <div><strong>Help</strong><a href="#faq">FAQ</a><a href="mailto:hello@visitbarcelona.cat">Contact 24/7</a><a href="#">Terms</a><a href="#">Privacy</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Visit Barcelona • Catalonia, Spain • Made with ❤️ in Barcelona</span>
+    <span>VISA • MC • AMEX • PAYPAL • KLARNA • APPLE PAY • 🔒 256-bit SSL</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
